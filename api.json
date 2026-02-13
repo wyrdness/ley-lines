@@ -1,51 +1,126 @@
 {
-  "id": "ley-lines",
-  "name": "Ley Lines",
-  "category": "Pseudoarchaeology",
-  "type": "Alleged Phenomenon",
-  "version": "1.0.0",
-  "last_updated": "2026-01-14",
-  "locations": [
-    {
-      "name": "Global",
-      "region": "Worldwide",
-      "country": "Various",
-      "coordinates": null
+  "meta": {
+    "version": "1.0.0",
+    "schema_version": "1.0.0",
+    "last_updated": "2026-02-13",
+    "repository": "https://github.com/wyrdness/ley-lines",
+    "maintainers": [
+      {
+        "name": "Wyrdness Team",
+        "github": "wyrdness",
+        "role": "maintainer"
+      }
+    ],
+    "license": {
+      "data": "CC0-1.0",
+      "content": "CC-BY-4.0"
     }
-  ],
-  "origin": {
-    "culture": "British/Modern Western",
-    "period": "1921-Present",
-    "source": "Alfred Watkins Theory"
   },
-  "description": {
-    "short": "Alleged alignments of ancient sites proposed by Alfred Watkins in 1921, later claimed as mystical energy lines, debunked by archaeology as coincidental alignments with no historical basis.",
-    "long": "Ley lines are alleged alignments of ancient sites, monuments, and landmarks first proposed by amateur archaeologist Alfred Watkins in 1921. Watkins suggested these alignments represented ancient trackways across the British landscape. Later, the concept was adopted by New Age and paranormal communities who reinterpreted ley lines as channels of mystical earth energy. Proponents claim these lines connect sacred sites, affect dowsing, influence human consciousness, and align with UFO activity. However, professional archaeologists and skeptics have thoroughly debunked the concept, demonstrating that apparent alignments are inevitable coincidences given the density of ancient sites, and that Watkins' original trackway theory lacks evidence. No scientific support exists for energy fields along these lines. The ley line concept represents a classic example of pseudoarchaeology and pattern-seeking behavior."
+  "phenomenon": {
+    "id": "ley-lines",
+    "name": "Ley Lines",
+    "aliases": [],
+    "category": "PSEUDOARCHAEOLOGY",
+    "subcategory": "Unknown",
+    "tags": [
+      "folklore",
+      "mythology"
+    ],
+    "status": "documented",
+    "description": {
+      "summary": "Ley lines represent a thoroughly debunked pseudoarchaeological concept with no evidence supporting either the original trackway theory or later mystical interpretations.",
+      "full": "Ley lines represent a thoroughly debunked pseudoarchaeological concept with no evidence supporting either the original trackway theory or later mystical interpretations. Apparent alignments are statistical coincidences inevitable given the density of ancient sites across landscapes. Professional archaeology has comprehensively demonstrated the lack of evidence for intentional alignments, while physics finds no support for claimed energy fields. The concept persists in alternative spirituality and popular culture despite scientific consensus against it, serving as a clear example of pseudoscience and the importance of critical thinking."
+    },
+    "etymology": {
+      "origin": "Unknown",
+      "meaning": "To be documented",
+      "first_use": "Unknown"
+    }
   },
-  "characteristics": [
-    "Alleged alignments of ancient sites",
-    "Proposed by Alfred Watkins (1921)",
-    "Later claimed as mystical energy lines",
-    "No archaeological evidence",
-    "Debunked by professional archaeology",
-    "Statistical coincidence explanation",
-    "Adopted by New Age movements",
-    "Pseudoarchaeological concept"
-  ],
-  "status": {
-    "confirmed": false,
-    "explanation": "Debunked pseudoarchaeological concept; apparent alignments are statistical coincidences, no evidence of ancient intentional alignments or mystical energies",
-    "evidence_level": "Debunked"
+  "classification": {
+    "taxonomy": {
+      "category": "PSEUDOARCHAEOLOGY",
+      "type": "Unknown",
+      "subtype": "Unknown",
+      "variant": "Unknown"
+    },
+    "related_phenomena": []
   },
-  "cultural_impact": {
-    "significance": "Influential in New Age and paranormal communities, classic example of pseudoarchaeology and pattern-seeking",
-    "modern_usage": "Continues in alternative spirituality, tourism, and fringe theories despite scientific debunking",
-    "folklore_type": "Modern Pseudoscientific Belief"
+  "characteristics": {
+    "physical": {
+      "features": [],
+      "morphology": "See README.md for detailed physical description"
+    },
+    "abilities": [],
+    "behavior": {
+      "activity_period": "unknown",
+      "disposition": "unknown",
+      "habitat_preference": []
+    }
   },
-  "see_also": [
-    "pseudoarchaeology",
-    "ancient-mysteries",
-    "earth-mysteries",
-    "sacred-geometry"
-  ]
+  "distribution": {
+    "range": {
+      "description": "Unknown",
+      "continents": [],
+      "countries": [],
+      "regions": []
+    },
+    "hotspots": [],
+    "temporal": {
+      "first_recorded": {
+        "date": "Unknown",
+        "circa": true,
+        "source": "Traditional folklore"
+      }
+    }
+  },
+  "history": {
+    "origins": {
+      "cultural_roots": "Unknown",
+      "earliest_accounts": "See README.md for historical details",
+      "folklore_connections": "Unknown"
+    },
+    "timeline": []
+  },
+  "sightings": {
+    "statistics": {
+      "total_documented": 0,
+      "verified": 0,
+      "disputed": 0,
+      "debunked": 0
+    },
+    "notable": [],
+    "database_path": "./sightings/"
+  },
+  "evidence": {
+    "physical": [],
+    "photographic": [],
+    "video": [],
+    "audio": [],
+    "trace": []
+  },
+  "theories": {
+    "paranormal": [],
+    "scientific": [],
+    "skeptical": []
+  },
+  "cultural": {
+    "folklore": {
+      "traditions": [],
+      "stories": [],
+      "beliefs": "See README.md for cultural context"
+    },
+    "popular_culture": {
+      "literature": [],
+      "film_tv": [],
+      "games": [],
+      "other": []
+    }
+  },
+  "research": {
+    "researchers": [],
+    "organizations": [],
+    "ongoing_studies": "None documented"
+  },
+  "sources": []
 }
